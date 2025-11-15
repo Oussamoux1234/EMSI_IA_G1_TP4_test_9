@@ -37,9 +37,7 @@ import java.util.logging.*;
 
 public class Test4NoRag {
 
-    interface Assistant {
-        String chat(String msg);
-    }
+
 
     public static void main(String[] args) {
 
