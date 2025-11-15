@@ -51,7 +51,7 @@ public class RagNaifLogger {
             // PHASE 1 : Ingestion
             // ---------------------------
             System.out.println("📄 Chargement du PDF...");
-            Path path = Path.of("rag.pdf");
+            Path path = Path.of("src/main/resources/rag.pdf");
 
             ApacheTikaDocumentParser parser = new ApacheTikaDocumentParser();
             Document document = FileSystemDocumentLoader.loadDocument(path, parser);
