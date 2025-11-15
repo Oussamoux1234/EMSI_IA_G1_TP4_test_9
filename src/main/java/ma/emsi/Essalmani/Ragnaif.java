@@ -47,7 +47,7 @@ public class Ragnaif {
             // PHASE 1 : Ingestion
             // ---------------------------
             System.out.println("📄 Chargement du PDF...");
-            Path path = Path.of("rag.pdf"); // Place ton PDF à la racine du projet
+            Path path = Path.of("src/main/resources/rag.pdf"); // Place ton PDF à la racine du projet
 
             ApacheTikaDocumentParser parser = new ApacheTikaDocumentParser();
             Document document = FileSystemDocumentLoader.loadDocument(path, parser);
